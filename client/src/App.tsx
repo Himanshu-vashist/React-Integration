@@ -1,11 +1,11 @@
-import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import React from "react";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 
-import HomeScreen from './screens/HomeScreen';
-import Login from './screens/Login';
-import Signup from './screens/Signup';
+import HomeScreen from "./screens/HomeScreen.js";
+import Login from "./screens/LoginScreen.js";   // 👈 make sure these exist
+import Signup from "./screens/SignupScreen.js";
 
-const App = () => {
+const App: React.FC = () => {
   return (
     <Router>
       <Routes>
